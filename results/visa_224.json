@@ -1,0 +1,29 @@
+{
+  "1 shots": {
+    "image_auroc": 0.6818,
+    "pixel_auroc": 0.8472,
+    "pixel_ap": 0.1608,
+    "recall": 0.2858,
+    "false_alarm": 0.121,
+    "extract_ms": 230.7637,
+    "match_ms": 0.603
+  },
+  "4 shots": {
+    "image_auroc": 0.7912,
+    "pixel_auroc": 0.8971,
+    "pixel_ap": 0.2316,
+    "recall": 0.4592,
+    "false_alarm": 0.1047,
+    "extract_ms": 230.7637,
+    "match_ms": 1.8124
+  },
+  "16 shots": {
+    "image_auroc": 0.8168,
+    "pixel_auroc": 0.9143,
+    "pixel_ap": 0.2761,
+    "recall": 0.5408,
+    "false_alarm": 0.1244,
+    "extract_ms": 230.7637,
+    "match_ms": 6.9368
+  }
+}
